@@ -1,0 +1,366 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|c:\\users\\jadem\\source\\repos\\trackworkout\\trackworkout\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|solutionrelative:trackworkout\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|c:\\users\\jadem\\source\\repos\\trackworkout\\trackworkout\\pages\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|solutionrelative:trackworkout\\pages\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|c:\\users\\jadem\\source\\repos\\trackworkout\\trackworkout\\pages\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|solutionrelative:trackworkout\\pages\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|c:\\users\\jadem\\source\\repos\\trackworkout\\trackworkout\\pages\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|solutionrelative:trackworkout\\pages\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|c:\\users\\jadem\\source\\repos\\trackworkout\\trackworkout\\pages\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|solutionrelative:trackworkout\\pages\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|c:\\users\\jadem\\source\\repos\\trackworkout\\trackworkout\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|solutionrelative:trackworkout\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|c:\\users\\jadem\\source\\repos\\trackworkout\\trackworkout\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|solutionrelative:trackworkout\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|c:\\users\\jadem\\source\\repos\\trackworkout\\trackworkout\\pages\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|solutionrelative:trackworkout\\pages\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|c:\\users\\jadem\\source\\repos\\trackworkout\\trackworkout\\pages\\users.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|solutionrelative:trackworkout\\pages\\users.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|c:\\users\\jadem\\source\\repos\\trackworkout\\trackworkout\\pages\\workouts.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|solutionrelative:trackworkout\\pages\\workouts.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\jadem\\AppData\\Local\\Temp\\.vsdbgsrc\\f3a2a8209cbbf34ced45c12f678ab9c2b3d0511f0c0bbc76e2aab48fe5f31ea9\\_Layout_cshtml.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|c:\\users\\jadem\\source\\repos\\trackworkout\\trackworkout\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|solutionrelative:trackworkout\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|c:\\users\\jadem\\source\\repos\\trackworkout\\trackworkout\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|solutionrelative:trackworkout\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|c:\\users\\jadem\\source\\repos\\trackworkout\\trackworkout\\pages\\editworkout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|solutionrelative:trackworkout\\pages\\editworkout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|c:\\users\\jadem\\source\\repos\\trackworkout\\trackworkout\\pages\\editworkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|solutionrelative:trackworkout\\pages\\editworkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|c:\\users\\jadem\\source\\repos\\trackworkout\\trackworkout\\pages\\workouts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|solutionrelative:trackworkout\\pages\\workouts.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|c:\\users\\jadem\\source\\repos\\trackworkout\\trackworkout\\pages\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|solutionrelative:trackworkout\\pages\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|c:\\users\\jadem\\source\\repos\\trackworkout\\trackworkout\\pages\\models\\sessiondata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|solutionrelative:trackworkout\\pages\\models\\sessiondata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|c:\\users\\jadem\\source\\repos\\trackworkout\\trackworkout\\pages\\models\\workout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|solutionrelative:trackworkout\\pages\\models\\workout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|c:\\users\\jadem\\source\\repos\\trackworkout\\trackworkout\\pages\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|solutionrelative:trackworkout\\pages\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|c:\\users\\jadem\\source\\repos\\trackworkout\\trackworkout\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{737E4DBA-122C-9499-E08B-8A81A9808126}|TrackWorkout\\TrackWorkout.csproj|solutionrelative:trackworkout\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Logout.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Logout.cshtml.cs",
+              "RelativeDocumentMoniker": "TrackWorkout\\Pages\\Logout.cshtml.cs",
+              "ToolTip": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Logout.cshtml.cs",
+              "RelativeToolTip": "TrackWorkout\\Pages\\Logout.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T01:45:50.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Logout.cshtml",
+              "RelativeDocumentMoniker": "TrackWorkout\\Pages\\Logout.cshtml",
+              "ToolTip": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Logout.cshtml",
+              "RelativeToolTip": "TrackWorkout\\Pages\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-10T01:45:39.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "TrackWorkout\\Pages\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Login.cshtml.cs",
+              "RelativeToolTip": "TrackWorkout\\Pages\\Login.cshtml.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAkwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T01:45:18.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Login.cshtml",
+              "RelativeDocumentMoniker": "TrackWorkout\\Pages\\Login.cshtml",
+              "ToolTip": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Login.cshtml",
+              "RelativeToolTip": "TrackWorkout\\Pages\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-10T01:45:08.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "TrackWorkout\\Pages\\Register.cshtml.cs",
+              "ToolTip": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Register.cshtml.cs",
+              "RelativeToolTip": "TrackWorkout\\Pages\\Register.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T01:44:47.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Register.cshtml",
+              "RelativeDocumentMoniker": "TrackWorkout\\Pages\\Register.cshtml",
+              "ToolTip": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Register.cshtml",
+              "RelativeToolTip": "TrackWorkout\\Pages\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-10T01:44:33.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "TrackWorkout\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Index.cshtml",
+              "RelativeToolTip": "TrackWorkout\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-10T01:44:00.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "TrackWorkout\\Pages\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "TrackWorkout\\Pages\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAAGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-09T13:00:54.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "TrackWorkout\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "TrackWorkout\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T07:29:06.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TrackWorkout\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "TrackWorkout\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T07:25:24.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Layout_cshtml.g.cs",
+              "DocumentMoniker": "C:\\Users\\jadem\\AppData\\Local\\Temp\\.vsdbgsrc\\f3a2a8209cbbf34ced45c12f678ab9c2b3d0511f0c0bbc76e2aab48fe5f31ea9\\_Layout_cshtml.g.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\f3a2a8209cbbf34ced45c12f678ab9c2b3d0511f0c0bbc76e2aab48fe5f31ea9\\_Layout_cshtml.g.cs",
+              "ToolTip": "C:\\Users\\jadem\\AppData\\Local\\Temp\\.vsdbgsrc\\f3a2a8209cbbf34ced45c12f678ab9c2b3d0511f0c0bbc76e2aab48fe5f31ea9\\_Layout_cshtml.g.cs [Read Only]",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\f3a2a8209cbbf34ced45c12f678ab9c2b3d0511f0c0bbc76e2aab48fe5f31ea9\\_Layout_cshtml.g.cs [Read Only]",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T07:25:07.7Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EditWorkout.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\EditWorkout.cshtml.cs",
+              "RelativeDocumentMoniker": "TrackWorkout\\Pages\\EditWorkout.cshtml.cs",
+              "ToolTip": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\EditWorkout.cshtml.cs",
+              "RelativeToolTip": "TrackWorkout\\Pages\\EditWorkout.cshtml.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T07:19:09.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EditWorkout.cshtml",
+              "DocumentMoniker": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\EditWorkout.cshtml",
+              "RelativeDocumentMoniker": "TrackWorkout\\Pages\\EditWorkout.cshtml",
+              "ToolTip": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\EditWorkout.cshtml",
+              "RelativeToolTip": "TrackWorkout\\Pages\\EditWorkout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T07:18:11.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Workouts.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Workouts.cshtml.cs",
+              "RelativeDocumentMoniker": "TrackWorkout\\Pages\\Workouts.cshtml.cs",
+              "ToolTip": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Workouts.cshtml.cs",
+              "RelativeToolTip": "TrackWorkout\\Pages\\Workouts.cshtml.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAgwDsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T07:17:26.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Workouts.cshtml",
+              "DocumentMoniker": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Workouts.cshtml",
+              "RelativeDocumentMoniker": "TrackWorkout\\Pages\\Workouts.cshtml",
+              "ToolTip": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Workouts.cshtml",
+              "RelativeToolTip": "TrackWorkout\\Pages\\Workouts.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T07:17:13.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Users.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Users.cshtml.cs",
+              "RelativeDocumentMoniker": "TrackWorkout\\Pages\\Users.cshtml.cs",
+              "ToolTip": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Users.cshtml.cs",
+              "RelativeToolTip": "TrackWorkout\\Pages\\Users.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T07:16:28.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Users.cshtml",
+              "DocumentMoniker": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Users.cshtml",
+              "RelativeDocumentMoniker": "TrackWorkout\\Pages\\Users.cshtml",
+              "ToolTip": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Users.cshtml",
+              "RelativeToolTip": "TrackWorkout\\Pages\\Users.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T07:15:56.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SessionData.cs",
+              "DocumentMoniker": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Models\\SessionData.cs",
+              "RelativeDocumentMoniker": "TrackWorkout\\Pages\\Models\\SessionData.cs",
+              "ToolTip": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Models\\SessionData.cs",
+              "RelativeToolTip": "TrackWorkout\\Pages\\Models\\SessionData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T07:14:23.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Workout.cs",
+              "DocumentMoniker": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Models\\Workout.cs",
+              "RelativeDocumentMoniker": "TrackWorkout\\Pages\\Models\\Workout.cs",
+              "ToolTip": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Models\\Workout.cs",
+              "RelativeToolTip": "TrackWorkout\\Pages\\Models\\Workout.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T07:14:04.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Models\\Users.cs",
+              "RelativeDocumentMoniker": "TrackWorkout\\Pages\\Models\\Users.cs",
+              "ToolTip": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\Pages\\Models\\Users.cs",
+              "RelativeToolTip": "TrackWorkout\\Pages\\Models\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T07:13:45.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\appsettings.json",
+              "RelativeDocumentMoniker": "TrackWorkout\\appsettings.json",
+              "ToolTip": "C:\\Users\\jadem\\source\\repos\\TrackWorkout\\TrackWorkout\\appsettings.json",
+              "RelativeToolTip": "TrackWorkout\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-09T07:12:01.154Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
