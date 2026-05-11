@@ -1,0 +1,72 @@
+﻿@page
+@model TrackWorkout.Pages.WorkoutsModel
+@{
+    ViewData["Title"] = "Workouts";
+    Layout = "_Layout";
+    ViewData["BodyClass"] = "workouts-page";
+}
+
+<div class="workout-card">
+    <h2>Workout Tracker</h2>
+
+    <form method="post">
+
+        <!-- Validation Errors -->
+        <div asp-validation-summary="All" class="text-danger"></div>
+
+        <div class="form-group">
+            <label>Workout Name:</label>
+            <input asp-for="WorkoutName" class="form-control" />
+        </div>
+
+        <div class="form-group">
+            <label>Duration (minutes):</label>
+            <input asp-for="Duration" type="number" class="form-control" />
+        </div>
+
+        <div class="form-group">
+            <label>Calories:</label>
+            <input asp-for="Calories" type="number" class="form-control" />
+        </div>
+
+        <!-- Removed manual date input -->
+        <!-- Date is now automatically set in backend -->
+
+        <button type="submit" class="btn btn-light w-100">
+            Add Workout
+        </button>
+
+    </form>
+
+    <h3 class="mt-4">Workout Log</h3>
+
+    <ul>
+        @foreach (var workout in Model.UserWorkouts)
+        {
+            <li>
+                @workout.WorkoutName -
+                @workout.Duration mins -
+                @workout.Calories calories -
+                @workout.WorkoutDate.ToString("MM/dd/yyyy")
+
+                <a asp-page="/EditWorkout"
+                   asp-route-id="@workout.Id"
+                   class="btn btn-warning btn-sm">
+                    Edit
+                </a>
+
+                <form method="post"
+                      asp-page-handler="Delete"
+                      asp-route-id="@workout.Id"
+                      style="display:inline;">
+
+                    <button type="submit"
+                            class="btn btn-danger btn-sm">
+                        Delete
+                    </button>
+
+                </form>
+            </li>
+        }
+    </ul>
+</div>
